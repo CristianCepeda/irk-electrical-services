@@ -1,0 +1,10 @@
+/* [project]/src/app/electrician.css [app-client] (css) */
+[data-theme="electrician"] {
+  --color-navy: #1c2b3a;
+  --color-muted: #6b7280;
+  --color-border: #e0e4ea;
+  --color-light: #eef2f7;
+  --font-serif: var(--font-inter-tight), ui-sans-serif, system-ui, sans-serif;
+}
+
+/*# sourceMappingURL=src_app_electrician_css_0w3-wzy._.single.css.map*/

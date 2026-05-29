@@ -1,0 +1,9 @@
+/* Electrician theme — navy/background/yellow */
+[data-theme="electrician"] {
+  --color-navy:   #1C2B3A;
+  --color-muted:  #6B7280;
+  --color-border: #E0E4EA;
+  --color-light:  #EEF2F7;
+  /* Remap font-serif to Inter Tight for electrician headings */
+  --font-serif: var(--font-inter-tight), ui-sans-serif, system-ui, sans-serif;
+}
